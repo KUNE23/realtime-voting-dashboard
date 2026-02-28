@@ -43,7 +43,7 @@ onMounted(() => {
       
       <h1 class="main-title">
         KOMISI PEMILIHAN KETUA MAHASISWA<br>
-        INFORMATIKA 2025/2026
+        INFORMATIKA 2026/2027
       </h1>
     </div>
 
